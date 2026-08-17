@@ -1,0 +1,276 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eee8e3;
+    color: #2b211d;
+}
+
+.menu {
+    background: #2b211d;
+    padding: 8px 0;
+}
+
+.logo {
+    width: 150px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.nav-link {
+    color: #e5ddd6 !important;
+    margin-left: 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #c7b9af !important;
+}
+
+.login-link {
+    border: 1px solid #c7b9af;
+    border-radius: 5px;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+}
+
+.banner {
+    width: 100%;
+    background: #5c514b;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.apresentacao {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.apresentacao h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.apresentacao p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.6;
+}
+
+.btn-academia {
+    background: #5c514b;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+}
+
+.btn-academia:hover {
+    background: #3e3530;
+    color: white;
+}
+
+.btn-produto {
+    width: 100%;
+    margin-top: 15px;
+    background: #5c514b;
+    color: white;
+    border: none;
+}
+
+.btn-produto:hover {
+    background: #3e3530;
+    color: white;
+}
+
+.produtos-destaque,
+.pagina-produtos {
+    padding: 40px 20px 70px;
+}
+
+.produtos-destaque h2,
+.pagina-produtos h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.produto-card {
+    height: 100%;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.produto-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    background: #faf8f6;
+    padding: 8px;
+}
+
+.produto-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.produto-card p {
+    color: #625952;
+    font-size: 14px;
+    flex-grow: 1;
+}
+
+.produto-card strong {
+    font-size: 18px;
+}
+
+.marca {
+    color: #766960;
+    margin-bottom: 8px;
+}
+
+.aviso-imagens {
+    text-align: center;
+    color: #766960;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+.sobre {
+    padding-top: 45px;
+    padding-bottom: 60px;
+}
+
+.sobre h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sobre h2 {
+    margin-bottom: 15px;
+}
+
+.sobre p {
+    line-height: 1.6;
+}
+
+.info-box {
+    background: #d8cec7;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.contato-area {
+    margin-top: 40px;
+}
+
+.mapa {
+    background: #d8cec7;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.voltar {
+    margin-top: 40px;
+}
+
+.form-control {
+    border: 1px solid #b8aaa1;
+}
+
+.form-control:focus {
+    border-color: #5c514b;
+    box-shadow: none;
+}
+
+.login-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-box > p {
+    text-align: center;
+    color: #6d625c;
+    margin-bottom: 30px;
+}
+
+.login-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.login-links a {
+    color: #5c514b;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+footer {
+    background: #2b211d;
+    color: #e5ddd6;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h5 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+
+    .logo {
+        width: 120px;
+        height: 50px;
+    }
+
+    .banner img {
+        min-height: 130px;
+        object-fit: cover;
+    }
+
+    .apresentacao h1 {
+        font-size: 28px;
+    }
+
+    .login-links {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
